@@ -1,0 +1,10 @@
+# 원시 운행 기록과 대용량 중간 파일은 올리지 않는다 (코드로 다시 만든다)
+raw/
+data/wait_table.csv
+data/dropoff_table.csv
+data/forecast_test.csv
+data/forecast_valid.csv
+data/forecast_error_by_zone.csv
+run_log.txt
+__pycache__/
+.ipynb_checkpoints/
